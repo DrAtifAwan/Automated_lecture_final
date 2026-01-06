@@ -1,0 +1,111 @@
+{
+    "placements": [
+        {
+            "course_id": 12,
+            "faculty_id": 2,
+            "timeslot_id": 16,
+            "classroom_id": 3,
+            "start_time": "14:41:00",
+            "end_time": "17:42:00",
+            "timeslot_label": "Monday 14:41-17:42",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 3,
+            "faculty_id": 4,
+            "timeslot_id": 16,
+            "classroom_id": 11,
+            "start_time": "14:41:00",
+            "end_time": "17:42:00",
+            "timeslot_label": "Monday 14:41-17:42",
+            "room_code": "B1-F0-08"
+        },
+        {
+            "course_id": 5,
+            "faculty_id": 2,
+            "timeslot_id": 1,
+            "classroom_id": 11,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Monday 08:30-09:50",
+            "room_code": "B1-F0-08"
+        },
+        {
+            "course_id": 11,
+            "faculty_id": 7,
+            "timeslot_id": 15,
+            "classroom_id": 3,
+            "start_time": "15:30:00",
+            "end_time": "16:40:00",
+            "timeslot_label": "Tuesday 15:30-16:40",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 13,
+            "faculty_id": 3,
+            "timeslot_id": 15,
+            "classroom_id": 11,
+            "start_time": "15:30:00",
+            "end_time": "16:40:00",
+            "timeslot_label": "Tuesday 15:30-16:40",
+            "room_code": "B1-F0-08"
+        },
+        {
+            "course_id": 1,
+            "faculty_id": 2,
+            "timeslot_id": 3,
+            "classroom_id": 11,
+            "start_time": "11:30:00",
+            "end_time": "12:50:00",
+            "timeslot_label": "Monday 11:30-12:50",
+            "room_code": "B1-F0-08"
+        },
+        {
+            "course_id": 2,
+            "faculty_id": 3,
+            "timeslot_id": 16,
+            "classroom_id": 10,
+            "start_time": "14:41:00",
+            "end_time": "17:42:00",
+            "timeslot_label": "Monday 14:41-17:42",
+            "room_code": "B1-F0-07"
+        },
+        {
+            "course_id": 4,
+            "faculty_id": 7,
+            "timeslot_id": 16,
+            "classroom_id": 1,
+            "start_time": "14:41:00",
+            "end_time": "17:42:00",
+            "timeslot_label": "Monday 14:41-17:42",
+            "room_code": "B1-F0-01"
+        },
+        {
+            "course_id": 10,
+            "faculty_id": 4,
+            "timeslot_id": 15,
+            "classroom_id": 1,
+            "start_time": "15:30:00",
+            "end_time": "16:40:00",
+            "timeslot_label": "Tuesday 15:30-16:40",
+            "room_code": "B1-F0-01"
+        }
+    ],
+    "unplaced": [
+        {
+            "course_id": 14,
+            "faculty_id": 4,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        },
+        {
+            "course_id": 6,
+            "faculty_id": 3,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        }
+    ],
+    "summary": {
+        "total_assigned_courses": 11,
+        "placed": 9,
+        "unplaced": 2
+    }
+}

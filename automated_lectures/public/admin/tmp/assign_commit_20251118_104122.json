@@ -1,0 +1,26 @@
+{
+    "inserted": 4,
+    "assignments": [
+        {
+            "course_id": 11,
+            "faculty_id": 7
+        },
+        {
+            "course_id": 12,
+            "faculty_id": 2
+        },
+        {
+            "course_id": 13,
+            "faculty_id": 3
+        },
+        {
+            "course_id": 14,
+            "faculty_id": 4
+        }
+    ],
+    "summary": {
+        "total_courses": 4,
+        "assigned": 4,
+        "unassigned": 0
+    }
+}

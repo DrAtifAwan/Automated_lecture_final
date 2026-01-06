@@ -1,0 +1,57 @@
+{
+    "inserted": 2,
+    "placements": [
+        {
+            "course_id": 4,
+            "faculty_id": 7,
+            "timeslot_id": 6,
+            "classroom_id": 5,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Wednesday 08:30-09:50",
+            "room_code": "B1-F0-06"
+        },
+        {
+            "course_id": 10,
+            "faculty_id": 4,
+            "timeslot_id": 10,
+            "classroom_id": 6,
+            "start_time": "10:28:00",
+            "end_time": "10:36:00",
+            "timeslot_label": "Friday 10:28-10:36",
+            "room_code": "R-101"
+        }
+    ],
+    "unplaced": [
+        {
+            "course_id": 3,
+            "faculty_id": 4,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        },
+        {
+            "course_id": 5,
+            "faculty_id": 2,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        },
+        {
+            "course_id": 1,
+            "faculty_id": 2,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        },
+        {
+            "course_id": 2,
+            "faculty_id": 3,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        },
+        {
+            "course_id": 6,
+            "faculty_id": 3,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        }
+    ],
+    "summary": {
+        "total_assigned_courses": 7,
+        "placed": 2,
+        "unplaced": 5
+    }
+}

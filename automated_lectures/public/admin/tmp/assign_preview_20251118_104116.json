@@ -1,0 +1,14 @@
+{
+    "assignments": {
+        "11": 7,
+        "12": 2,
+        "13": 3,
+        "14": 4
+    },
+    "unassigned": [],
+    "summary": {
+        "total_courses": 4,
+        "assigned": 4,
+        "unassigned": 0
+    }
+}

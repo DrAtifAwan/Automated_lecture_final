@@ -1,0 +1,80 @@
+{
+    "placements": [
+        {
+            "course_id": 3,
+            "faculty_id": 4,
+            "timeslot_id": 1,
+            "classroom_id": 3,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Monday 08:30-09:50",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 5,
+            "faculty_id": 2,
+            "timeslot_id": 11,
+            "classroom_id": 3,
+            "start_time": "09:00:00",
+            "end_time": "10:00:00",
+            "timeslot_label": "Monday 09:00-10:00",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 1,
+            "faculty_id": 2,
+            "timeslot_id": 2,
+            "classroom_id": 3,
+            "start_time": "10:00:00",
+            "end_time": "11:20:00",
+            "timeslot_label": "Monday 10:00-11:20",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 2,
+            "faculty_id": 3,
+            "timeslot_id": 1,
+            "classroom_id": 1,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Monday 08:30-09:50",
+            "room_code": "B1-F0-01"
+        },
+        {
+            "course_id": 4,
+            "faculty_id": 7,
+            "timeslot_id": 1,
+            "classroom_id": 5,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Monday 08:30-09:50",
+            "room_code": "B1-F0-06"
+        },
+        {
+            "course_id": 10,
+            "faculty_id": 4,
+            "timeslot_id": 11,
+            "classroom_id": 1,
+            "start_time": "09:00:00",
+            "end_time": "10:00:00",
+            "timeslot_label": "Monday 09:00-10:00",
+            "room_code": "B1-F0-01"
+        },
+        {
+            "course_id": 6,
+            "faculty_id": 3,
+            "timeslot_id": 11,
+            "classroom_id": 5,
+            "start_time": "09:00:00",
+            "end_time": "10:00:00",
+            "timeslot_label": "Monday 09:00-10:00",
+            "room_code": "B1-F0-06"
+        }
+    ],
+    "unplaced": [],
+    "summary": {
+        "total_assigned_courses": 7,
+        "placed": 7,
+        "unplaced": 0
+    }
+}

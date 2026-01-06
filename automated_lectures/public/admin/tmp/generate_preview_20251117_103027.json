@@ -1,0 +1,76 @@
+{
+    "placements": [
+        {
+            "course_id": 3,
+            "faculty_id": 4,
+            "timeslot_id": 9,
+            "classroom_id": 3,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Friday 08:30-09:50",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 5,
+            "faculty_id": 2,
+            "timeslot_id": 10,
+            "classroom_id": 3,
+            "start_time": "10:28:00",
+            "end_time": "10:36:00",
+            "timeslot_label": "Friday 10:28-10:36",
+            "room_code": "B2-F0-05"
+        },
+        {
+            "course_id": 2,
+            "faculty_id": 3,
+            "timeslot_id": 6,
+            "classroom_id": 1,
+            "start_time": "08:30:00",
+            "end_time": "09:50:00",
+            "timeslot_label": "Wednesday 08:30-09:50",
+            "room_code": "B1-F0-01"
+        },
+        {
+            "course_id": 4,
+            "faculty_id": 7,
+            "timeslot_id": 3,
+            "classroom_id": 5,
+            "start_time": "11:30:00",
+            "end_time": "12:50:00",
+            "timeslot_label": "Monday 11:30-12:50",
+            "room_code": "B1-F0-06"
+        },
+        {
+            "course_id": 10,
+            "faculty_id": 4,
+            "timeslot_id": 5,
+            "classroom_id": 6,
+            "start_time": "10:00:00",
+            "end_time": "11:20:00",
+            "timeslot_label": "Tuesday 10:00-11:20",
+            "room_code": "R-101"
+        },
+        {
+            "course_id": 6,
+            "faculty_id": 3,
+            "timeslot_id": 7,
+            "classroom_id": 1,
+            "start_time": "10:00:00",
+            "end_time": "11:20:00",
+            "timeslot_label": "Wednesday 10:00-11:20",
+            "room_code": "B1-F0-01"
+        }
+    ],
+    "unplaced": [
+        {
+            "course_id": 1,
+            "faculty_id": 2,
+            "reason": "No compatible timeslot+room found (capacity or multimedia or availability)"
+        }
+    ],
+    "summary": {
+        "total_assigned_courses": 7,
+        "placed": 6,
+        "unplaced": 1
+    }
+}
